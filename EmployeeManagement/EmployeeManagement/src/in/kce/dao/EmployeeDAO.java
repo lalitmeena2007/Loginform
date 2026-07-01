@@ -91,7 +91,7 @@ public class EmployeeDAO {
 	    try {
 	        PreparedStatement preparedStatement = connection.prepareStatement(query);
 
-	        preparedStatement.setString(1, empId);2
+	        preparedStatement.setString(1, empId);
 
 	        ResultSet resultSet = preparedStatement.executeQuery();
 
